@@ -1,5 +1,4 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+export 'src/mixin.dart';
+export 'src/types.dart';
+export 'src/widgets/speech_to_text_enhunced_widget.dart';
+export 'src/widgets/blinking_indicator_widget.dart';
